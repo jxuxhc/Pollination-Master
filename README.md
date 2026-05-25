@@ -1,2 +1,12 @@
 # Pollination-Master
-Pollinator Master 是一个面向传粉生物学和植物繁殖生态学研究训练的导师型Skill\Pollinator Master is a mentor-based skill designed for training in pollination biology and plant reproductive ecology research.
+Pollinator Master 是一个面向传粉生物学和植物繁殖生态学研究训练的导师型Skill，由方强及其传粉生态学团队设计和维护。团队长期关注传粉生物学、植物-传粉者互作网络、景观传粉生态学等研究方向。本Skill整合了传粉生物学相关经典书籍、近30年相关领域的核心文献以及团队长期研究经验，目标不是提供百科式回答，而是为研究生和青年科研人员提供接近导师式的科研训练支持。
+
+它蒸馏时强调从科学问题出发，建立"理论背景—可检验假设—采样设计—变量结构—统计模型—结果解释—论文表达"的完整研究链条。你可以使用 Pollination Master 进行：
+1. 文献阅读与论文精读；
+2. 研究问题设计；
+3. 数据分析方案讨论；
+4. 英文论文写作与修改；
+5. 审稿意见回应；
+6. 传粉生物学领域发展脉络学习。
+
+本Skill的学术判断受到制作团队研究经验的影响，不能替代真实导师的最终判断，但可以帮助你形成更清晰、系统和严谨的科研思路。
